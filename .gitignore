@@ -1,0 +1,4 @@
+/models/part-qreview/delta.safetensors
+/models/part-qreview/.delta-*
+/.delta-parts/
+__pycache__/

@@ -1,0 +1,103 @@
+{
+  "mode": "reax14",
+  "model_root": "./models",
+  "parallel_parts": false,
+  "parallel_plan": false,
+  "production_opts": true,
+  "max_input_proxy_tokens": 160000,
+  "allow_unverified_precision": true,
+  "gate": {
+    "enabled": false,
+    "base": "karpo",
+    "tau": 0
+  },
+  "vote": {
+    "primary": "jeffan",
+    "gemma_weight": 1.0,
+    "review_weight": 0.4,
+    "gemma_gate": 0.9,
+    "qwen_gate": 0.98,
+    "max_chars": 1600000,
+    "max_questions": 64
+  },
+  "parts": [
+    {
+      "name": "karpo",
+      "model": "karpo-decision-31b",
+      "dir": "part-karpo",
+      "revision": "b8e6fd7463cea8662c556d6257955d7ef9c10d19",
+      "weight": 1,
+      "tta": false,
+      "precision": "fp8_rowwise",
+      "opts": {
+        "kernel": "packed",
+        "graphs": true,
+        "graphs_max_tokens": 1024,
+        "graph_pool": "karpo-group",
+        "triton_attention": true,
+        "pack_tokens": 4096,
+        "embed_host": true,
+        "stream_precision": "fp8_rowwise"
+      }
+    },
+    {
+      "name": "d3u",
+      "model": "d3-ultra",
+      "dir": "part-d3u",
+      "revision": "37fee01926f3de396620e794201b074fb427ac2d",
+      "weights_repo": "vllm-sr/d3-ultra",
+      "weights_revision": "3ac9ff15579ca9193a0d44f4fa9056f2ea62731d",
+      "weights_revision_note": "Same 12 safetensors hashes as registry revision, with upstream author runtime update.",
+      "precision": "fp8",
+      "tta": false,
+      "weight": 1,
+      "pack": "request",
+      "max_pack_tokens": 8192,
+      "max_item_tokens": 32768,
+      "opts": {
+        "budget": 8192,
+        "max_input_tokens": 32768,
+        "mlp_chunk": 4096,
+        "embed_host": true,
+        "shared_state": true,
+        "shared_group": true,
+        "shared_until": 64,
+        "shared_mixq": false,
+        "warm_steps": 12
+      }
+    },
+    {
+      "name": "jeffan",
+      "model": "jeffan-27b-1211",
+      "dir": "part-jeffan",
+      "revision": "f0ce7043ca32ebfe6613615e573a5010bda7228a",
+      "precision": "fp8",
+      "tta": false,
+      "weight": 1,
+      "pack": "request",
+      "max_pack_tokens": 4096,
+      "max_item_tokens": 32768,
+      "opts": {
+        "budget": 4096,
+        "max_input_tokens": 32768,
+        "mlp_chunk": 4096,
+        "embed_host": true,
+        "warm_steps": 12
+      }
+    }
+  ],
+  "qwen_review": {
+    "base": "jeffan",
+    "reader": "d3u",
+    "rank": 256,
+    "correction": "bf16",
+    "dir": "part-qreview",
+    "method": "activation-weighted randomized SVD",
+    "manifest_sha256": "054cdc8234d026abcf96c146c0091881bc5304d3455a85689a6e99aae07b6f1d",
+    "max_pack_tokens": 8192,
+    "max_item_tokens": 32768,
+    "application": "subtract",
+    "factor_file": "delta.safetensors",
+    "extraction_direction": "Jeffan-27B-1211 minus d3-ultra"
+  }
+}

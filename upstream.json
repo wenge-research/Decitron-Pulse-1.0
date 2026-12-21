@@ -1,0 +1,115 @@
+{
+  "d3_alt": {
+    "evidence": {
+      "LICENSE": {
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "source": "https://huggingface.co/vllm-sr/d3-ultra/blob/3ac9ff15579ca9193a0d44f4fa9056f2ea62731d/LICENSE"
+      },
+      "NOTICE": {
+        "sha256": "d7522881de6b8417b997953c9b82d54e1be61952571a163c2fcf77f1e199406d",
+        "source": "https://huggingface.co/vllm-sr/d3-ultra/blob/3ac9ff15579ca9193a0d44f4fa9056f2ea62731d/NOTICE"
+      },
+      "README.md": {
+        "sha256": "c4c83c5d6ad9176da1a6c3d601c73abe9cde5f42765e9023c7d4c216deca9646",
+        "source": "https://huggingface.co/vllm-sr/d3-ultra/blob/3ac9ff15579ca9193a0d44f4fa9056f2ea62731d/README.md"
+      }
+    },
+    "license": "apache-2.0",
+    "model": "vllm-sr/d3-ultra",
+    "revision": "3ac9ff15579ca9193a0d44f4fa9056f2ea62731d"
+  },
+  "duumvir": {
+    "evidence": {
+      "README.md": {
+        "sha256": "aa429d16e02815a9dda0bbb31a8778bde1e873c7cd68538a3d0457b7edcdfed4",
+        "source": "https://huggingface.co/tardellirs/duumvir-decider/blob/2931a822d9add1014e73959bb649864528110104/README.md"
+      }
+    },
+    "license": "apache-2.0",
+    "model": "tardellirs/duumvir-decider",
+    "revision": "2931a822d9add1014e73959bb649864528110104"
+  },
+  "gemma": {
+    "evidence": {
+      "README.md": {
+        "sha256": "e209f5c435b1e66055bd6d7c29185103ae8d2027a03a96b359335154f206b82b",
+        "source": "https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md"
+      }
+    },
+    "license": "apache-2.0",
+    "model": "google/gemma-4-31B-it",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+  },
+  "jeffan": {
+    "evidence": {
+      "LICENSE": {
+        "sha256": "9333c90f04b2c10a3f9a0ef41837261231b671970e13b4a886e37fe3b51ad2a1",
+        "source": "https://huggingface.co/tattrongvu/Jeffan-27B-1211/blob/f0ce7043ca32ebfe6613615e573a5010bda7228a/LICENSE"
+      },
+      "README.md": {
+        "sha256": "32fe7b7021595fea9fa99a4102f10e77034a584194d2f5297800cf371c23fa80",
+        "source": "https://huggingface.co/tattrongvu/Jeffan-27B-1211/blob/f0ce7043ca32ebfe6613615e573a5010bda7228a/README.md"
+      },
+      "inference/LICENSE": {
+        "sha256": "9333c90f04b2c10a3f9a0ef41837261231b671970e13b4a886e37fe3b51ad2a1",
+        "source": "https://huggingface.co/tattrongvu/Jeffan-27B-1211/blob/f0ce7043ca32ebfe6613615e573a5010bda7228a/inference/LICENSE"
+      }
+    },
+    "license": "apache-2.0",
+    "model": "tattrongvu/Jeffan-27B-1211",
+    "revision": "f0ce7043ca32ebfe6613615e573a5010bda7228a"
+  },
+  "karpo": {
+    "evidence": {
+      "LICENSE": {
+        "sha256": "f55746ffa4558bbf92895636f8efcf5afa73b8e549313618ec32f406c489f4ff",
+        "source": "https://huggingface.co/MachinePulseAI/karpo-decision-31B/blob/b8e6fd7463cea8662c556d6257955d7ef9c10d19/LICENSE"
+      },
+      "NOTICE": {
+        "sha256": "d2476be1b1c92c2609a86f393496e6f83e454eb1976bd0bd238641b07c719563",
+        "source": "https://huggingface.co/MachinePulseAI/karpo-decision-31B/blob/b8e6fd7463cea8662c556d6257955d7ef9c10d19/NOTICE"
+      },
+      "README.md": {
+        "sha256": "34c34d3a352cf21d76f7be521bb000f3ec71d8880f3adaa8ddf8e37a474db344",
+        "source": "https://huggingface.co/MachinePulseAI/karpo-decision-31B/blob/b8e6fd7463cea8662c556d6257955d7ef9c10d19/README.md"
+      },
+      "licenses/Gemma-4-LICENSE": {
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "source": "https://huggingface.co/MachinePulseAI/karpo-decision-31B/blob/b8e6fd7463cea8662c556d6257955d7ef9c10d19/licenses/Gemma-4-LICENSE"
+      }
+    },
+    "license": "apache-2.0",
+    "model": "MachinePulseAI/karpo-decision-31B",
+    "revision": "b8e6fd7463cea8662c556d6257955d7ef9c10d19"
+  },
+  "knowline": {
+    "evidence": {
+      "LICENSE": {
+        "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "source": "https://huggingface.co/PelaAI/KnowLine-31B-Gen2/blob/fd99a9ed2255d8a67dd47a44cc429e638f611593/LICENSE"
+      },
+      "README.md": {
+        "sha256": "54e0a11d16ab3e36966936f6e9ec4305301621200add9ad5fc0fe13cb736a158",
+        "source": "https://huggingface.co/PelaAI/KnowLine-31B-Gen2/blob/fd99a9ed2255d8a67dd47a44cc429e638f611593/README.md"
+      }
+    },
+    "license": "apache-2.0",
+    "model": "PelaAI/KnowLine-31B-Gen2",
+    "revision": "fd99a9ed2255d8a67dd47a44cc429e638f611593"
+  },
+  "qwen": {
+    "evidence": {
+      "LICENSE": {
+        "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "source": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/37561816e66b5b9153b1b64c10968c18c1e6f4a0/LICENSE"
+      },
+      "README.md": {
+        "sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+        "source": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/37561816e66b5b9153b1b64c10968c18c1e6f4a0/README.md"
+      }
+    },
+    "license": "apache-2.0",
+    "model": "Qwen/Qwen3.8-27B",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+  }
+}

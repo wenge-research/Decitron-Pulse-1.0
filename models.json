@@ -1,0 +1,347 @@
+{
+  "d3_alt": {
+    "dir": "part-d3u",
+    "files": {
+      "chat_template.jinja": [
+        8952,
+        "git",
+        "c0c686f9c38d70d179fb7b5f5aa7530bc913dda3"
+      ],
+      "config.json": [
+        3949,
+        "git",
+        "cbe862cc698dfdc4c91ec5a37023c165c63e4ad1"
+      ],
+      "decision_config.json": [
+        9093,
+        "git",
+        "84db705b981039b6d5109f48c2708d393928a378"
+      ],
+      "merges.txt": [
+        3353259,
+        "git",
+        "a494e019ca1502219fd0128658b979e5f05ae8e8"
+      ],
+      "model-00001-of-00011.safetensors": [
+        4997471976,
+        "sha256",
+        "58a8a3345ff967d60bb07b6d7518ec00ad6c7576d1693fbbade4d9028b00e8a5"
+      ],
+      "model-00002-of-00011.safetensors": [
+        4965144568,
+        "sha256",
+        "ca4380db3fd1ca76580ed2a045006e94158b08eeb423741728b04c60ab2b06c0"
+      ],
+      "model-00003-of-00011.safetensors": [
+        4933789248,
+        "sha256",
+        "f76dd766ab3900856d7229f32770ef1f4095e866afdff7ed53ad1b0e17f6632e"
+      ],
+      "model-00004-of-00011.safetensors": [
+        4965227496,
+        "sha256",
+        "8badeb33c5c7f6d0cec03cf2a839964bf413a3a66148a70a873bf0668b99fcad"
+      ],
+      "model-00005-of-00011.safetensors": [
+        4974750552,
+        "sha256",
+        "9a3d5f1507ace3ad5ada1d3eb6bf83c04356205286cb78bd38f132a1ae7e2afb"
+      ],
+      "model-00006-of-00011.safetensors": [
+        4924266240,
+        "sha256",
+        "4f6c78980569c9809d9cfe78ba2ef099bc31d16526b69c8cbf7aa3f9a264cef3"
+      ],
+      "model-00007-of-00011.safetensors": [
+        4974750560,
+        "sha256",
+        "171b8cba586f78f76ec14f09cecffbc3bd612f732f351c5ae63569d9d913b5c2"
+      ],
+      "model-00008-of-00011.safetensors": [
+        4902229944,
+        "sha256",
+        "2b1b2f351cbcab8b8c40b1d6acb28b3a1aec9ff64157f8feca582f205a14e83a"
+      ],
+      "model-00009-of-00011.safetensors": [
+        4996786840,
+        "sha256",
+        "4562bf2ee02d4d98b11f5c702e349cd8fed4405d5207595ff74a6733db2485fc"
+      ],
+      "model-00010-of-00011.safetensors": [
+        4902229960,
+        "sha256",
+        "05011d5a27526fcbacd18a7c7c48ee219840fbc99a2c7681b05b93a3bb24bdb9"
+      ],
+      "model-00011-of-00011.safetensors": [
+        2634155256,
+        "sha256",
+        "4e873d792f70ec72b23fd75efaafc1941b496150284471b6e5b68ccbe2af048d"
+      ],
+      "model.safetensors.index.json": [
+        103954,
+        "git",
+        "d8b3102fa62fdb8e4ed1befb8ce04864ad8cfce8"
+      ],
+      "preprocessor_config.json": [
+        390,
+        "git",
+        "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+      ],
+      "readout.safetensors": [
+        5222480,
+        "sha256",
+        "a60b7a43b4d5698c426338695daf1ce02d6e8c536ce56a980664330246ee88d7"
+      ],
+      "tokenizer.json": [
+        12809320,
+        "sha256",
+        "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
+      ],
+      "tokenizer_config.json": [
+        17928,
+        "git",
+        "5de744b3fca2129d7186979ae47c06be33903243"
+      ],
+      "video_preprocessor_config.json": [
+        385,
+        "git",
+        "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+      ],
+      "vocab.json": [
+        6722759,
+        "git",
+        "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+      ]
+    },
+    "repo": "vllm-sr/d3-ultra",
+    "revision": "3ac9ff15579ca9193a0d44f4fa9056f2ea62731d",
+    "role": "Qwen reader"
+  },
+  "duumvir": {
+    "dir": "part-duumvir",
+    "files": {
+      "adapter.safetensors": [
+        8819547112,
+        "sha256",
+        "343c0155d2aecaf1a5edd263cfbf6acbcc97e46a31d03dd2aa56b456886f987d"
+      ],
+      "adapter_config.json": [
+        670,
+        "git",
+        "4c6e690331c56a878ea8f6884fc670d508a33cea"
+      ]
+    },
+    "repo": "tardellirs/duumvir-decider",
+    "revision": "2931a822d9add1014e73959bb649864528110104",
+    "role": "Gemma low-rank adapter"
+  },
+  "jeffan": {
+    "dir": "part-jeffan",
+    "files": {
+      "chat_template.jinja": [
+        9004,
+        "git",
+        "9bd39df8984ba783a0b32cf2ebcd2117136e79ff"
+      ],
+      "config.json": [
+        2883,
+        "git",
+        "4c2f7c6debe8e9162d2af3ef8ba98fa8e2d1553e"
+      ],
+      "dm_config.json": [
+        201,
+        "git",
+        "0e033ecc86267914777d1c9f604ec08d6027fde3"
+      ],
+      "generation_config.json": [
+        213,
+        "git",
+        "8510c5ba2693c7c0215e2a51eb65991425d8f6ea"
+      ],
+      "model-00001-of-00003.safetensors": [
+        19971886720,
+        "sha256",
+        "281aeeef5f8ff307d9a5ddc657288804af91cf87eadf2c6fccd2aa851e834bf0"
+      ],
+      "model-00002-of-00003.safetensors": [
+        19954257776,
+        "sha256",
+        "ed3bca1f2993c768be19130472b854c87ed06997b92eca7565c5a3f7825ebb26"
+      ],
+      "model-00003-of-00003.safetensors": [
+        13865965160,
+        "sha256",
+        "72706997178e73acdab3c3b21699bc305e02743aa64c9bca3cfb22c22f94ff5a"
+      ],
+      "model.safetensors.index.json": [
+        83871,
+        "git",
+        "c195c8c3edecbe73967fcd08e9cc8e8dd56961b3"
+      ],
+      "tokenizer.json": [
+        19989325,
+        "sha256",
+        "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+      ],
+      "tokenizer_config.json": [
+        2143,
+        "git",
+        "e2d00ced8444e3d91c88e83d50fa80186df1b442"
+      ]
+    },
+    "repo": "tattrongvu/Jeffan-27B-1211",
+    "revision": "f0ce7043ca32ebfe6613615e573a5010bda7228a",
+    "role": "Qwen reader"
+  },
+  "karpo": {
+    "dir": "part-karpo",
+    "files": {
+      "chat_template.jinja": [
+        18683,
+        "git",
+        "4741bf6e4132ba23a5537f9d6e74e9a6d613d7cd"
+      ],
+      "config.json": [
+        5058,
+        "git",
+        "ad7095420ed99abcc7d65ac4b1c64e9d38d56e8e"
+      ],
+      "decision_config.json": [
+        4602,
+        "git",
+        "b7be608489f6be014246390d0b7f1ca78973bc7d"
+      ],
+      "model-00001-of-00012.safetensors": [
+        5179883988,
+        "sha256",
+        "e8f79b35baf066e637de91b4431c00580964edfc14895f3d0f954f853f585e0c"
+      ],
+      "model-00002-of-00012.safetensors": [
+        5362123354,
+        "sha256",
+        "445ad9238f356a33d95805987dc1d4423d6edd28f98834c8c067144f3f1dded3"
+      ],
+      "model-00003-of-00012.safetensors": [
+        5307118276,
+        "sha256",
+        "17fc66f2ad82e3d64c6bfb15eced517b3dce0674f69d85d6425617bebbdae75a"
+      ],
+      "model-00004-of-00012.safetensors": [
+        5218992802,
+        "sha256",
+        "bc143af2dfd6f8bca2c90a4b00ab0343659ba5e52bd17ddca1ca8c8000736e6c"
+      ],
+      "model-00005-of-00012.safetensors": [
+        5252065676,
+        "sha256",
+        "b9a0c59605458763d36227c2b039d9889d706ef9056ea8004c876b1da9f0b567"
+      ],
+      "model-00006-of-00012.safetensors": [
+        5163944082,
+        "sha256",
+        "6523793ec9a57c228fd65398effad0be20b9a3181cd5470b9ec59e5585b51613"
+      ],
+      "model-00007-of-00012.safetensors": [
+        5362123426,
+        "sha256",
+        "36008e3a93ec1c194252b9db0196a46f48c13cf1fae16422334751b1d312f2cd"
+      ],
+      "model-00008-of-00012.safetensors": [
+        5307118332,
+        "sha256",
+        "196142ef340cf5f64944b790cdd1bd21d650eb8d82fdcd537c3e1b4659e876cc"
+      ],
+      "model-00009-of-00012.safetensors": [
+        5218992802,
+        "sha256",
+        "101407fc2ce5dbc7b2d465b1eb830ae16d5f9b70d0163149de793afc755fd822"
+      ],
+      "model-00010-of-00012.safetensors": [
+        5362167060,
+        "sha256",
+        "56ffdc00d38f17784cde54c8a02d34954a100cfbb536e159dd9dee0ecd445f31"
+      ],
+      "model-00011-of-00012.safetensors": [
+        5163944074,
+        "sha256",
+        "904134bb30fcb565bee081c4517bcf5abe6d497e8f259a7a9e7199bc4c405047"
+      ],
+      "model-00012-of-00012.safetensors": [
+        4647855400,
+        "sha256",
+        "3dcd0968c8a2227eeba74e40c182dbdcafa30c2495b5b16e660fec623d0ecd48"
+      ],
+      "model.safetensors.index.json": [
+        108310,
+        "git",
+        "76b88f078f0527c4b78430d11d18babf5f285eb8"
+      ],
+      "readout.safetensors": [
+        5483600,
+        "sha256",
+        "ccb630d849aed395b9a61cf72cd375cf6f91ccd133998df691cc7185aa82b90a"
+      ],
+      "tokenizer.json": [
+        32169626,
+        "sha256",
+        "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+      ],
+      "tokenizer_config.json": [
+        3728,
+        "git",
+        "b22e2c5c05597a7e8c0cb1cebdb7d45570772005"
+      ]
+    },
+    "repo": "MachinePulseAI/karpo-decision-31B",
+    "revision": "b8e6fd7463cea8662c556d6257955d7ef9c10d19",
+    "role": "Gemma primary"
+  },
+  "knowline": {
+    "dir": "part-knowline",
+    "files": {
+      "chat_template.jinja": [
+        16934,
+        "git",
+        "f62ca843a405a3066bdbddba8e42c92dd1ca4058"
+      ],
+      "config.json": [
+        4633,
+        "git",
+        "7c9196936179ac0f6886796eb196ea4e2c236bf2"
+      ],
+      "knowline_layout.py": [
+        12776,
+        "git",
+        "f03fa79562517441dd6c8bfb5d681b9a9fea516f"
+      ],
+      "knowline_server.py": [
+        61776,
+        "git",
+        "c89ab1152f494345601beab81dc1cf2160332a49"
+      ],
+      "processor_config.json": [
+        1689,
+        "git",
+        "5465974d23e1eca2c46c2809b26c997946ce0d90"
+      ],
+      "temperatures.json": [
+        18,
+        "git",
+        "f9fbeb0d08c289e3d9987062b865761aa8b67ad6"
+      ],
+      "tokenizer.json": [
+        32169626,
+        "sha256",
+        "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+      ],
+      "tokenizer_config.json": [
+        2095,
+        "git",
+        "375b25dc8be85705251e41be1c25310d24932051"
+      ]
+    },
+    "repo": "PelaAI/KnowLine-31B-Gen2",
+    "revision": "fd99a9ed2255d8a67dd47a44cc429e638f611593",
+    "role": "Gemma reviewer layout, tokenizer and temperatures only"
+  }
+}

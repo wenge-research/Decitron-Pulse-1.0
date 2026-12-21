@@ -1,0 +1,35 @@
+Decitron Pulse 1.0
+
+Original integration and voting code in this package is offered under Apache-2.0.
+The upstream models, tokenizers and software retain their own licenses and
+notices. The revision and filename inventories are in models.json, upstream.json
+and runtime_pins.json. Attribution does not imply endorsement.
+
+Gemma branch
+Karpo Decision, Copyright 2026 MachinePulse Pte. Ltd., based on Gemma 4 by
+Google DeepMind. See notices/karpo, including the upstream NOTICE.
+KnowLine-31B-Gen2 by PelaAI. See notices/knowline.
+Duumvir Decider by tardellirs, Apache-2.0, revision
+2931a822d9add1014e73959bb649864528110104. The adapter remains upstream.
+This integration applies it to the shared FP8 Karpo projections and pairs
+the resulting Gemma decision with a separately routed Qwen decision.
+
+Qwen branch
+Qwen, Copyright 2026 Alibaba Cloud. See notices/qwen.
+D3 Ultra, Copyright 2026 vLLM Semantic Router Team. See notices/d3_alt.
+Jeffan-27B-1211, Copyright 2026 tattrongvu. See notices/jeffan.
+Modified assets in models/part-qreview were derived from the original
+D3 Ultra and Jeffan weights. The 400 large decoder projection differences
+are approximated by BF16 factor pairs. The stored direction is Jeffan
+minus D3. D3 inference subtracts that approximation from Jeffan's FP8
+projections. Both tokenizers, output heads and model-specific tensors
+are loaded from the pinned upstream checkpoints. The accompanying
+manifest also identifies auxiliary extraction outputs for auditing.
+Only the delta tensor file is required from that extraction to serve.
+
+Runtime
+Required Notice: Copyright 2026 productivity-boost.com Betriebs UG (haftungsbeschränkt) & Co. KG, Passau, Germany (https://github.com/reaxlabs/reax-engine)
+REAX Engine is used at the MIT-licensed revision in runtime_pins.json.
+See notices/reax/LICENSE and notices/reax/NOTICE for its full credits and
+additional third-party terms. Decision Index by apolinario is used for
+evaluation. The evaluation suite is obtained separately.
